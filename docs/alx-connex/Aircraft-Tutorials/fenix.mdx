@@ -1,0 +1,79 @@
+---
+title: Fenix A32X
+---
+
+### Setting up the Fenix A32X with Hoppie
+
+Load the Fenix A32X into your Simulator, either MSFS2020 or MSFS2024. Then, open the Fenix App on your Desktop, and enter your Hoppie UserID into the Hoppie field.
+Click "Restart Aircraft" to apply the changes. You will only need to do this step once. If you don't use Hoppie for more than 90 days, you will need to re-do this step.
+
+### Initalizing
+
+Once the aircraft is loaded, you have obtained clearence from ATC, and you have Initliazed the Flight, click MCDU MENU -> ATSU -> AOC Menu -> ATC Clearence -> Pre Depature Clearence.
+At minimum, you will need to provide the following Information:
+
+- Stand/Gate
+- Current ATIS Code (If no ATIS station is available, you can use "N")
+- Station Code: **IMPORTANT** Set station code to **FFTX** [Frontier Virtual RX], this is how ALX Connex Recieves your messages.
+
+Wait up to 2 minutes and you will recieve a message from ALX Connex with your company Pre-Departure Clearence.
+Once you have recieved your Pre-Departure Clearence, you are ready to depart.
+
+:::warning
+
+If you do not request a Pre Depature Clearence, you will not be able to recieve any messages from ALX Connex throuhout the flight.
+
+:::
+:::note
+
+Pre Depature Clearence from ALX Connex has to be requested before Push Back from the gate. After the Aircraft Starts moving, Pre Depature Clearence is No Longer Available from ALX Connex.
+
+:::
+
+### Receiving Gate and Ground Service Assignments
+
+There are two ways to receive Gate and Ground Service Assignments:
+
+1. Automatically recieve a Gate and Ground Service Assignment from ALX Connex approxmently 150 Miles out from the arrival airport.
+2. Manually requqest a Gate and Ground Service Assignment from ALX Connex at any time. (Only available on select aircraft)
+
+#### Automatically Receiving Gate and Ground Service Assignments
+
+When you are approximately 150 Miles out from the arrival airport, you will recieve a message from ALX Connex with your Gate and Ground Service Assignment.
+The message will look like this, and contain the following information:
+
+```
+HI. EXPECT STAND D7 WITH GROUND WORLDWIDE FLIGHT SERVICES (GPU INOP)
+
+```
+
+This is a very simular message to what pilots in the real world recieve from there company dispatchers.
+
+You will recieve a Gate Assignment, a Ground Service Assignment, and a possible failure message.
+The possible failure message will be in the format of "GPU INOP", "WEATHER", "OTHER", etc.
+
+You will need to follow the instructions in the message to proceed with the Gate and Ground Service Assignment.
+
+Failures are randomly assigned by ALX Connex, and do not need to be simulated if the pilot chooses not to.
+
+#### Manually Receiving Gate and Ground Service Assignments
+
+To manually request a Gate and Ground Service Assignment, you will need to send a freetext message to the `FFTX` station with the following information:
+
+- Your ETA in Zulu Time,
+- Any Special Needs, such as "WCHS", "WCHR", or "WCHC". If you do not have any special needs, you do not need to include this field.
+- And any fuel requests you may have for the next leg.
+
+Here is a example of a message you would send to the `FFTX` station:
+
+```
+ETA 2055Z
+2XWCHS
+REQ 15800LBS FUEL
+```
+
+:::tip
+
+If you would rather not type out this message, you can simplysend any single character to the `FFTX` station as a replacement for the message.
+
+:::
